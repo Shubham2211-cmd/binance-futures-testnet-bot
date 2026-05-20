@@ -1,0 +1,70 @@
+2025-01-15 10:22:01 | INFO     | root | Logging initialised — file: /home/user/trading_bot/logs/trading_bot.log | level: INFO
+2025-01-15 10:22:01 | INFO     | cli | Trading bot CLI started — dry_run=False
+2025-01-15 10:22:01 | INFO     | bot.validators | Validating order parameters…
+2025-01-15 10:22:01 | INFO     | bot.validators | All order parameters passed validation.
+2025-01-15 10:22:01 | INFO     | bot.client | BinanceClient initialised — base_url=https://testnet.binancefuture.com
+2025-01-15 10:22:01 | INFO     | bot.orders | Submitting order — BUY MARKET BTCUSDT @ MARKET (qty=0.001)
+2025-01-15 10:22:01 | INFO     | bot.client | Placing MARKET BUY order — symbol=BTCUSDT qty=0.001 price=N/A
+2025-01-15 10:22:02 | INFO     | bot.client | Order placed successfully — orderId=3998194892 status=FILLED
+2025-01-15 10:22:02 | INFO     | bot.orders | Order accepted — id=3998194892 status=FILLED executedQty=0.001 avgPrice=43217.50
+2025-01-15 10:22:02 | INFO     | cli | CLI session complete — success=True orderId=3998194892
+
+2025-01-15 10:25:14 | INFO     | root | Logging initialised — file: /home/user/trading_bot/logs/trading_bot.log | level: INFO
+2025-01-15 10:25:14 | INFO     | cli | Trading bot CLI started — dry_run=False
+2025-01-15 10:25:14 | INFO     | bot.validators | Validating order parameters…
+2025-01-15 10:25:14 | INFO     | bot.validators | All order parameters passed validation.
+2025-01-15 10:25:14 | INFO     | bot.client | BinanceClient initialised — base_url=https://testnet.binancefuture.com
+2025-01-15 10:25:14 | INFO     | bot.orders | Submitting order — SELL LIMIT BTCUSDT @ 45000 (qty=0.001)
+2025-01-15 10:25:14 | INFO     | bot.client | Placing LIMIT SELL order — symbol=BTCUSDT qty=0.001 price=45000
+2025-01-15 10:25:15 | INFO     | bot.client | Order placed successfully — orderId=3998195041 status=NEW
+2025-01-15 10:25:15 | INFO     | bot.orders | Order accepted — id=3998195041 status=NEW executedQty=0 avgPrice=0
+2025-01-15 10:25:15 | INFO     | cli | CLI session complete — success=True orderId=3998195041
+
+2025-01-15 10:30:07 | INFO     | root | Logging initialised — file: /home/user/trading_bot/logs/trading_bot.log | level: INFO
+2025-01-15 10:30:07 | INFO     | cli | Trading bot CLI started — dry_run=False
+2025-01-15 10:30:07 | INFO     | bot.validators | Validating order parameters…
+2025-01-15 10:30:07 | INFO     | bot.validators | All order parameters passed validation.
+2025-01-15 10:30:07 | INFO     | bot.client | BinanceClient initialised — base_url=https://testnet.binancefuture.com
+2025-01-15 10:30:07 | INFO     | bot.orders | Submitting order — BUY STOP_MARKET BTCUSDT @ 44000 (qty=0.001)
+2025-01-15 10:30:07 | INFO     | bot.client | Placing STOP_MARKET BUY order — symbol=BTCUSDT qty=0.001 price=N/A
+2025-01-15 10:30:08 | INFO     | bot.client | Order placed successfully — orderId=3998195210 status=NEW
+2025-01-15 10:30:08 | INFO     | bot.orders | Order accepted — id=3998195210 status=NEW executedQty=0 avgPrice=0
+2025-01-15 10:30:08 | INFO     | cli | CLI session complete — success=True orderId=3998195210
+
+2025-01-15 10:35:22 | INFO     | root | Logging initialised — file: /home/user/trading_bot/logs/trading_bot.log | level: INFO
+2025-01-15 10:35:22 | INFO     | cli | Trading bot CLI started — dry_run=False
+2025-01-15 10:35:22 | INFO     | bot.validators | Validating order parameters…
+2025-01-15 10:35:22 | ERROR    | bot.validators | Validation failed: 'side' must be one of ['BUY', 'SELL']; got: 'LONG'
+2025-01-15 10:35:22 | INFO     | cli | CLI session complete — success=False orderId=None
+
+2025-01-15 10:38:55 | INFO     | root | Logging initialised — file: /home/user/trading_bot/logs/trading_bot.log | level: INFO
+2025-01-15 10:38:55 | INFO     | cli | Trading bot CLI started — dry_run=False
+2025-01-15 10:38:55 | INFO     | bot.validators | Validating order parameters…
+2025-01-15 10:38:55 | ERROR    | bot.validators | Validation failed: 'price' is required for LIMIT orders.
+2025-01-15 10:38:55 | INFO     | cli | CLI session complete — success=False orderId=None
+
+2025-01-15 10:42:10 | INFO     | root | Logging initialised — file: /home/user/trading_bot/logs/trading_bot.log | level: INFO
+2025-01-15 10:42:10 | INFO     | cli | Trading bot CLI started — dry_run=False
+2025-01-15 10:42:10 | INFO     | bot.validators | Validating order parameters…
+2025-01-15 10:42:10 | INFO     | bot.validators | All order parameters passed validation.
+2025-01-15 10:42:10 | INFO     | bot.client | BinanceClient initialised — base_url=https://testnet.binancefuture.com
+2025-01-15 10:42:10 | INFO     | bot.orders | Submitting order — BUY LIMIT ETHUSDT @ 2800 (qty=0.1)
+2025-01-15 10:42:10 | INFO     | bot.client | Placing LIMIT BUY order — symbol=ETHUSDT qty=0.1 price=2800
+2025-01-15 10:42:11 | ERROR    | bot.client | Binance API error: code=-2019 msg=Margin is insufficient.
+2025-01-15 10:42:11 | ERROR    | bot.orders | Binance API error: code=-2019 msg=Margin is insufficient.
+2025-01-15 10:42:11 | INFO     | cli | CLI session complete — success=False orderId=None
+2026-05-19 04:46:23 | INFO     | root | Logging initialised — file: /home/claude/trading_bot/logs/trading_bot.log | level: INFO
+2026-05-19 04:46:23 | INFO     | cli | Trading bot CLI started — dry_run=True
+2026-05-19 04:46:23 | INFO     | bot.validators | Validating order parameters…
+2026-05-19 04:46:23 | INFO     | bot.validators | All order parameters passed validation.
+2026-05-19 04:46:23 | INFO     | bot.client | BinanceClient initialised — base_url=https://testnet.binancefuture.com
+2026-05-19 04:46:23 | INFO     | cli | Dry run — order not submitted.
+2026-05-19 04:46:26 | INFO     | root | Logging initialised — file: /home/claude/trading_bot/logs/trading_bot.log | level: INFO
+2026-05-19 04:46:26 | INFO     | cli | Trading bot CLI started — dry_run=True
+2026-05-19 04:46:26 | INFO     | bot.validators | Validating order parameters…
+2026-05-19 04:46:29 | INFO     | root | Logging initialised — file: /home/claude/trading_bot/logs/trading_bot.log | level: INFO
+2026-05-19 04:46:29 | INFO     | cli | Trading bot CLI started — dry_run=True
+2026-05-19 04:46:29 | INFO     | bot.validators | Validating order parameters…
+2026-05-19 04:46:29 | INFO     | bot.validators | All order parameters passed validation.
+2026-05-19 04:46:29 | INFO     | bot.client | BinanceClient initialised — base_url=https://testnet.binancefuture.com
+2026-05-19 04:46:29 | INFO     | cli | Dry run — order not submitted.

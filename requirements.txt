@@ -1,0 +1,10 @@
+# Core dependencies
+requests>=2.31.0
+urllib3>=2.0.0
+
+# Optional — load credentials from a .env file
+python-dotenv>=1.0.0
+
+# Development / testing (optional)
+pytest>=8.0.0
+pytest-mock>=3.12.0
